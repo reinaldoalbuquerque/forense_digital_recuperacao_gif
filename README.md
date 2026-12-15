@@ -5,7 +5,9 @@
 Experimento de recuperação de arquivos GIF de uma partição FAT32
 formatada, comparando Foremost, Scalpel e DejaVu Forensics com uma
 classe GIF nativa e modelos de machine learning retreinados (MLP +
-Transformer de bytes em cascata).
+Transformer de bytes em cascata). Estrutura do repositório inspirada
+em [JotavioS/recuperacao-dados-formatados](https://github.com/JotavioS/recuperacao-dados-formatados),
+que fez o experimento análogo com PDFs.
 
 ## Resultados — imagem real FAT32 (4 GiB, 100 GIFs)
 
