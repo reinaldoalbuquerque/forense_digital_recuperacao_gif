@@ -1,0 +1,382 @@
+{
+  "parte": "header",
+  "limiar": 0.85,
+  "acuracia_camada2": 0.9415760869565217,
+  "acuracia_camada3": 0.9972826086956522,
+  "acuracia_cascata": 0.9616545893719807,
+  "fracao_escalada": 0.043327294685990336,
+  "ms_por_cluster_camada3": 3.7472584253348016,
+  "modelo": "modelos_com_gif/header_transformer.pt",
+  "relatorio": {
+    "camada2": {
+      "NEG": {
+        "precision": 0.9386848341232228,
+        "recall": 0.9568236714975845,
+        "f1-score": 0.9476674641148325,
+        "support": 3312.0
+      },
+      "JPEG": {
+        "precision": 0.9605911330049262,
+        "recall": 0.975,
+        "f1-score": 0.967741935483871,
+        "support": 200.0
+      },
+      "PNG": {
+        "precision": 0.7961783439490446,
+        "recall": 0.625,
+        "f1-score": 0.7002801120448179,
+        "support": 200.0
+      },
+      "PUB": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 200.0
+      },
+      "TIFF": {
+        "precision": 0.8484848484848485,
+        "recall": 0.84,
+        "f1-score": 0.8442211055276382,
+        "support": 200.0
+      },
+      "ACCDB": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 200.0
+      },
+      "SQL": {
+        "precision": 0.9945652173913043,
+        "recall": 1.0,
+        "f1-score": 0.997275204359673,
+        "support": 183.0
+      },
+      "MSG": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 197.0
+      },
+      "EML": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 203.0
+      },
+      "ONE": {
+        "precision": 1.0,
+        "recall": 0.995,
+        "f1-score": 0.9974937343358395,
+        "support": 200.0
+      },
+      "JEX": {
+        "precision": 0.9852216748768473,
+        "recall": 1.0,
+        "f1-score": 0.9925558312655087,
+        "support": 200.0
+      },
+      "PPT": {
+        "precision": 0.9949494949494949,
+        "recall": 0.985,
+        "f1-score": 0.9899497487437185,
+        "support": 200.0
+      },
+      "ODP": {
+        "precision": 1.0,
+        "recall": 0.995,
+        "f1-score": 0.9974937343358395,
+        "support": 200.0
+      },
+      "XLS": {
+        "precision": 1.0,
+        "recall": 0.9707602339181286,
+        "f1-score": 0.9851632047477745,
+        "support": 171.0
+      },
+      "ODS": {
+        "precision": 0.7035398230088495,
+        "recall": 0.795,
+        "f1-score": 0.7464788732394366,
+        "support": 200.0
+      },
+      "DOC": {
+        "precision": 0.965,
+        "recall": 0.965,
+        "f1-score": 0.965,
+        "support": 200.0
+      },
+      "ODT": {
+        "precision": 0.8988095238095238,
+        "recall": 0.755,
+        "f1-score": 0.8206521739130435,
+        "support": 200.0
+      },
+      "GIF": {
+        "precision": 0.9047619047619048,
+        "recall": 0.8417721518987342,
+        "f1-score": 0.8721311475409836,
+        "support": 158.0
+      },
+      "accuracy": 0.9415760869565217,
+      "macro avg": {
+        "precision": 0.943932599908887,
+        "recall": 0.9277420031841359,
+        "f1-score": 0.9346724594251654,
+        "support": 6624.0
+      },
+      "weighted avg": {
+        "precision": 0.9413401199830631,
+        "recall": 0.9415760869565217,
+        "f1-score": 0.940792433974552,
+        "support": 6624.0
+      }
+    },
+    "camada3": {
+      "NEG": {
+        "precision": 0.9984917043740573,
+        "recall": 0.9993961352657005,
+        "f1-score": 0.998943715104874,
+        "support": 3312.0
+      },
+      "JPEG": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 200.0
+      },
+      "PNG": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 200.0
+      },
+      "PUB": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 200.0
+      },
+      "TIFF": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 200.0
+      },
+      "ACCDB": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 200.0
+      },
+      "SQL": {
+        "precision": 0.9891891891891892,
+        "recall": 1.0,
+        "f1-score": 0.9945652173913043,
+        "support": 183.0
+      },
+      "MSG": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 197.0
+      },
+      "EML": {
+        "precision": 1.0,
+        "recall": 0.9901477832512315,
+        "f1-score": 0.995049504950495,
+        "support": 203.0
+      },
+      "ONE": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 200.0
+      },
+      "JEX": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 200.0
+      },
+      "PPT": {
+        "precision": 1.0,
+        "recall": 0.965,
+        "f1-score": 0.9821882951653944,
+        "support": 200.0
+      },
+      "ODP": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 200.0
+      },
+      "XLS": {
+        "precision": 0.9939759036144579,
+        "recall": 0.9649122807017544,
+        "f1-score": 0.9792284866468842,
+        "support": 171.0
+      },
+      "ODS": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 200.0
+      },
+      "DOC": {
+        "precision": 0.9521531100478469,
+        "recall": 0.995,
+        "f1-score": 0.9731051344743277,
+        "support": 200.0
+      },
+      "ODT": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 200.0
+      },
+      "GIF": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 158.0
+      },
+      "accuracy": 0.9972826086956522,
+      "macro avg": {
+        "precision": 0.9963227726236418,
+        "recall": 0.9952475666232604,
+        "f1-score": 0.9957266863185156,
+        "support": 6624.0
+      },
+      "weighted avg": {
+        "precision": 0.997347018121398,
+        "recall": 0.9972826086956522,
+        "f1-score": 0.9972839411019723,
+        "support": 6624.0
+      }
+    },
+    "cascata": {
+      "NEG": {
+        "precision": 0.9548139397519196,
+        "recall": 0.976147342995169,
+        "f1-score": 0.9653627948641386,
+        "support": 3312.0
+      },
+      "JPEG": {
+        "precision": 0.9751243781094527,
+        "recall": 0.98,
+        "f1-score": 0.9775561097256857,
+        "support": 200.0
+      },
+      "PNG": {
+        "precision": 0.875,
+        "recall": 0.7,
+        "f1-score": 0.7777777777777778,
+        "support": 200.0
+      },
+      "PUB": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 200.0
+      },
+      "TIFF": {
+        "precision": 0.9162303664921466,
+        "recall": 0.875,
+        "f1-score": 0.8951406649616368,
+        "support": 200.0
+      },
+      "ACCDB": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 200.0
+      },
+      "SQL": {
+        "precision": 0.9945652173913043,
+        "recall": 1.0,
+        "f1-score": 0.997275204359673,
+        "support": 183.0
+      },
+      "MSG": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 197.0
+      },
+      "EML": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 203.0
+      },
+      "ONE": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 200.0
+      },
+      "JEX": {
+        "precision": 0.9950248756218906,
+        "recall": 1.0,
+        "f1-score": 0.9975062344139651,
+        "support": 200.0
+      },
+      "PPT": {
+        "precision": 1.0,
+        "recall": 0.98,
+        "f1-score": 0.98989898989899,
+        "support": 200.0
+      },
+      "ODP": {
+        "precision": 1.0,
+        "recall": 0.995,
+        "f1-score": 0.9974937343358395,
+        "support": 200.0
+      },
+      "XLS": {
+        "precision": 1.0,
+        "recall": 0.9883040935672515,
+        "f1-score": 0.9941176470588236,
+        "support": 171.0
+      },
+      "ODS": {
+        "precision": 0.8252427184466019,
+        "recall": 0.85,
+        "f1-score": 0.8374384236453202,
+        "support": 200.0
+      },
+      "DOC": {
+        "precision": 0.975,
+        "recall": 0.975,
+        "f1-score": 0.975,
+        "support": 200.0
+      },
+      "ODT": {
+        "precision": 0.9502762430939227,
+        "recall": 0.86,
+        "f1-score": 0.9028871391076115,
+        "support": 200.0
+      },
+      "GIF": {
+        "precision": 0.9466666666666667,
+        "recall": 0.8987341772151899,
+        "f1-score": 0.922077922077922,
+        "support": 158.0
+      },
+      "accuracy": 0.9616545893719807,
+      "macro avg": {
+        "precision": 0.9671080225318835,
+        "recall": 0.9487880896543116,
+        "f1-score": 0.9571962579015213,
+        "support": 6624.0
+      },
+      "weighted avg": {
+        "precision": 0.9612473207921352,
+        "recall": 0.9616545893719807,
+        "f1-score": 0.9609911206365613,
+        "support": 6624.0
+      }
+    }
+  },
+  "amostras_teste": 6624
+}

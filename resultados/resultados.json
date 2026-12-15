@@ -1,0 +1,83 @@
+[
+  {
+    "config": "estrutura",
+    "tempo_s": 11.7,
+    "mb_por_s": 365.6,
+    "recuperados": 100,
+    "exatos": 98,
+    "de": 100,
+    "falsos_positivos": 2,
+    "fp_por_gb": 0.47,
+    "fp_detalhe": [
+      [
+        "18386.gif",
+        990613,
+        true
+      ],
+      [
+        "7607.gif",
+        9492,
+        true
+      ]
+    ],
+    "faltando": [
+      "014-studio-radio-internet.gif",
+      "088-dooranimation1.gif"
+    ],
+    "stdout": "\n100 arquivos recuperados em 7.6 s\n109.9 MB, 1043964 clusters lidos, 100 candidatos, 0 descartados, 0 vetados pela rede\n   GIF      100\n"
+  },
+  {
+    "config": "estrutura_remontar",
+    "tempo_s": 11.2,
+    "mb_por_s": 382.0,
+    "recuperados": 100,
+    "exatos": 98,
+    "de": 100,
+    "falsos_positivos": 2,
+    "fp_por_gb": 0.47,
+    "fp_detalhe": [
+      [
+        "18386.gif",
+        990613,
+        true
+      ],
+      [
+        "7607.gif",
+        9492,
+        true
+      ]
+    ],
+    "faltando": [
+      "014-studio-radio-internet.gif",
+      "088-dooranimation1.gif"
+    ],
+    "stdout": "\n=== remontagem de arquivos fragmentados ===\n0 remontados de 0 candidatos (0.0 MB)\n\n100 arquivos recuperados em 7.9 s\n109.9 MB, 1043964 clusters lidos, 100 candidatos, 0 descartados, 0 vetados pela rede\n   GIF      100\n"
+  },
+  {
+    "config": "ml_completo",
+    "tempo_s": 15.7,
+    "mb_por_s": 273.7,
+    "recuperados": 100,
+    "exatos": 98,
+    "de": 100,
+    "falsos_positivos": 2,
+    "fp_por_gb": 0.47,
+    "fp_detalhe": [
+      [
+        "18386.gif",
+        990613,
+        true
+      ],
+      [
+        "7607.gif",
+        9492,
+        true
+      ]
+    ],
+    "faltando": [
+      "014-studio-radio-internet.gif",
+      "088-dooranimation1.gif"
+    ],
+    "stdout": "\n=== remontagem de arquivos fragmentados ===\n0 remontados de 0 candidatos (0.0 MB)\n\n=== resgate de arquivos sem cabecalho ===\n0 resgatados (0.0 MB) de 0 clusters livres examinados\n\n100 arquivos recuperados em 7.9 s\n109.9 MB, 1043964 clusters lidos, 100 candidatos, 0 descartados, 0 vetados pela rede\n   GIF      100\n"
+  }
+]

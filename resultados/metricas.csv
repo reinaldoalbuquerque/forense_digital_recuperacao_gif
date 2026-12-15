@@ -1,0 +1,5 @@
+ferramenta,versao,originais,extraidos,md5_exatos,recuperacao_integral_pct,ausentes_hash,sem_correspondencia,duplicados
+Foremost,1.5.7,100,101,9,9.0,91,92,0
+Scalpel,1.60,100,101,9,9.0,91,92,0
+DejaVu Forensics (estrutura),GIF nativo,100,100,98,98.0,2,2,0
+DejaVu Forensics (ML),MLP+Transformer,100,100,98,98.0,2,2,0

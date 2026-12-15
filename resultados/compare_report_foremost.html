@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard de Comparação de Arquivos</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif, Arial; background: linear-gradient(135deg, #8B1538 0%, #B8456D 40%, #A91E4A 70%, #6B1429 100%); min-height: 100vh; padding: 40px 20px; color: #333; }
+.container { max-width: 1400px; margin: 0 auto; }
+.header { background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(20px); border-radius: 24px; padding: 48px; margin-bottom: 32px; box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3); text-align: center; border: 1px solid rgba(255, 255, 255, 0.3); }
+.logo-container { margin-bottom: 24px; display: flex; justify-content: center; align-items: center; }
+.logo-ufpe { height: 120px; width: auto; padding: 20px 40px; background: linear-gradient(135deg, #8B1538, #A91E4A); border-radius: 16px; box-shadow: 0 8px 24px rgba(139, 21, 56, 0.3); }
+.header h1 { font-size: 3em; font-weight: 800; background: linear-gradient(135deg, #8B1538, #A91E4A); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 16px; letter-spacing: -1px; }
+.subtitle { font-size: 1.1em; color: #64748b; font-weight: 400; }
+.stats-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; margin-bottom: 32px; }
+@media (max-width: 900px) { .stats-grid { grid-template-columns: 1fr; } }
+.card { background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(20px); border-radius: 20px; padding: 32px; box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3); border: 1px solid rgba(255, 255, 255, 0.3); transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); position: relative; overflow: hidden; }
+.card::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg, #8B1538, #B8456D, #A91E4A); transform: scaleX(0); transition: transform 0.4s ease; }
+.card:hover { transform: translateY(-8px) scale(1.02); box-shadow: 0 28px 80px rgba(0, 0, 0, 0.4); }
+.card:hover::before { transform: scaleX(1); }
+.card-title { font-size: 1.4em; font-weight: 700; color: #1e293b; margin-bottom: 24px; display: flex; align-items: center; gap: 12px; }
+.card-title::before { content: ""; width: 8px; height: 8px; background: linear-gradient(135deg, #8B1538, #B8456D); border-radius: 50%; animation: pulse 2s ease-in-out infinite; }
+@keyframes pulse { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.5; transform: scale(1.5); } }
+.metric { display: flex; justify-content: space-between; align-items: center; padding: 16px 0; border-bottom: 1px solid rgba(0, 0, 0, 0.06); transition: all 0.3s ease; }
+.metric:last-child { border-bottom: none; }
+.metric:hover { padding-left: 8px; background: linear-gradient(90deg, rgba(139, 21, 56, 0.05), transparent); }
+.metric-label { font-size: 1em; font-weight: 500; color: #475569; }
+.metric-value { font-size: 1.15em; font-weight: 700; color: #1e293b; padding: 8px 20px; border-radius: 12px; background: linear-gradient(135deg, rgba(139, 21, 56, 0.08), rgba(184, 69, 109, 0.08)); }
+.highlight { color: #8B1538; font-weight: 700; }
+.success { color: #10b981; }
+.warning { color: #f59e0b; }
+.danger { color: #ef4444; }
+.info-section { background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(20px); border-radius: 20px; padding: 40px; box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3); border: 1px solid rgba(255, 255, 255, 0.3); }
+.section-title { font-size: 1.8em; font-weight: 700; color: #1e293b; margin-bottom: 24px; text-align: center; }
+.info-list { list-style: none; padding: 0; }
+.info-list li { padding: 12px 0; color: #475569; font-size: 1.05em; display: flex; align-items: start; gap: 12px; }
+.info-list li::before { content: "→"; color: #8B1538; font-weight: bold; font-size: 1.2em; }
+.progress-bar { height: 8px; background: rgba(0, 0, 0, 0.05); border-radius: 8px; overflow: hidden; margin: 16px 0; }
+.progress-fill { height: 100%; background: linear-gradient(90deg, #8B1538, #B8456D, #A91E4A); border-radius: 8px; transition: width 1.5s cubic-bezier(0.4, 0, 0.2, 1); animation: slideIn 1.5s ease; }
+@keyframes slideIn { from { width: 0%; } }
+@keyframes fadeInUp { from { opacity: 0; transform: translateY(40px); } to { opacity: 1; transform: translateY(0); } }
+.card, .info-section { animation: fadeInUp 0.8s ease forwards; }
+.card:nth-child(1) { animation-delay: 0.1s; opacity: 0; }
+.card:nth-child(2) { animation-delay: 0.2s; opacity: 0; }
+.info-section { animation-delay: 0.3s; opacity: 0; }
+code { background: rgba(139, 21, 56, 0.1); padding: 4px 8px; border-radius: 6px; font-family: "Courier New", monospace; color: #8B1538; font-weight: 600; }
+@media (max-width: 768px) { .logo-ufpe { height: 80px; padding: 15px 30px; } .header h1 { font-size: 2em; } }
+</style>
+</head>
+<body>
+<div class="container">
+<div class="header">
+<div class="logo-container">
+<img src="https://www.ufpe.br/image/company_logo?img_id=20911&t=1759176355719" alt="Logo UFPE" class="logo-ufpe">
+</div>
+<h1>Análise de Integridade de Arquivos</h1>
+<p class="subtitle">Comparação MD5 Hash · Gerado em 2026-12-12 15:59:49</p>
+</div>
+<div class="stats-grid">
+<div class="card">
+<div class="card-title">Visão Geral</div>
+<div class="metric"><span class="metric-label">Arquivos Originais Únicos</span><span class="metric-value highlight">100</span></div>
+<div class="metric"><span class="metric-label">Arquivos Escaneados</span><span class="metric-value highlight">101</span></div>
+<div class="metric"><span class="metric-label">Hash Original</span><span class="metric-value">originalPathHash.txt</span></div>
+<div class="metric"><span class="metric-label">Hash Recuperação</span><span class="metric-value">recoveryPathHash.txt</span></div>
+</div>
+<div class="card">
+<div class="card-title">Resultados de Recuperação</div>
+<div class="metric"><span class="metric-label">Recuperados com Sucesso</span><span class="metric-value success">9 (9.0%)</span></div>
+<div class="progress-bar"><div class="progress-fill" style="width: 9.0%"></div></div>
+<div class="metric"><span class="metric-label">Não Recuperados</span><span class="metric-value danger">91 (91.0%)</span></div>
+<div class="metric"><span class="metric-label">Duplicados</span><span class="metric-value warning">0 (0.0%)</span></div>
+<div class="metric"><span class="metric-label">Novos/Não-originais</span><span class="metric-value">92</span></div>
+</div>
+</div>
+<div class="info-section">
+<h2 class="section-title">Como Reproduzir</h2>
+<ul class="info-list">
+<li>Gere os hashes originais usando <code>python compare_files.py -G -o /caminho/originais</code></li>
+<li>Execute a comparação com <code>python compare_files.py -r /caminho/recuperados</code></li>
+<li>Abra este relatório (<code>compare_report.html</code>) em qualquer navegador moderno</li>
+<li>Os hashes MD5 garantem verificação de integridade byte-a-byte dos arquivos</li>
+</ul>
+</div>
+</div>
+</body>
+</html>
